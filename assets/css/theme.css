@@ -1,0 +1,95 @@
+:root {
+  --color-banner: #8a1c1c;
+  --color-banner-muted: #f2e0c9;
+  --color-paper: #f8f3e9;
+  --color-ink: #1f1b18;
+  --color-emblem: #8a1c1c;
+  --color-star: #c79b3b;
+  --color-accent: #c79b3b;
+}
+
+body {
+  background-image: linear-gradient(135deg, rgba(0, 0, 0, 0.06) 25%, transparent 25%),
+    linear-gradient(225deg, rgba(0, 0, 0, 0.06) 25%, transparent 25%),
+    linear-gradient(45deg, rgba(0, 0, 0, 0.03) 25%, transparent 25%),
+    linear-gradient(315deg, rgba(0, 0, 0, 0.03) 25%, var(--color-paper) 25%);
+  background-size: 12px 12px;
+}
+
+.hero {
+  background: linear-gradient(120deg, rgba(138, 28, 28, 0.92), rgba(31, 27, 24, 0.82));
+  color: var(--color-paper);
+  position: relative;
+}
+
+.hero:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 6px;
+  background-color: var(--color-star);
+}
+
+.hero a {
+  color: inherit;
+}
+
+.hero-subpage {
+  background:
+    linear-gradient(120deg, rgba(199, 155, 59, 0.85), rgba(31, 27, 24, 0.75));
+}
+
+.chapter-links {
+  background-image: repeating-linear-gradient(
+    45deg,
+    rgba(199, 155, 59, 0.15),
+    rgba(199, 155, 59, 0.15) 10px,
+    rgba(242, 224, 201, 0.5) 10px,
+    rgba(242, 224, 201, 0.5) 20px
+  );
+}
+
+.chapter-list a {
+  background-image: linear-gradient(
+    to right,
+    rgba(138, 28, 28, 0.08),
+    transparent 60%
+  );
+}
+
+.story-chapter {
+  background-color: rgba(255, 255, 255, 0.35);
+  padding: 1.5rem;
+}
+
+.chapter-section {
+  background-image: linear-gradient(
+    to bottom,
+    rgba(242, 224, 201, 0.85),
+    rgba(248, 243, 233, 0.95)
+  );
+  box-shadow: 0 12px 24px rgba(31, 27, 24, 0.15);
+}
+
+.audio-block {
+  border: 2px solid rgba(138, 28, 28, 0.5);
+  padding: 1.25rem;
+  background-color: rgba(255, 255, 255, 0.6);
+}
+
+.audio-block audio {
+  width: 100%;
+}
+
+.chapter-actions a {
+  text-decoration: none;
+  font-family: 'Russo One', sans-serif;
+  letter-spacing: 0.08em;
+}
+
+.site-footer {
+  background-image: linear-gradient(90deg, rgba(31, 27, 24, 0.95), rgba(138, 28, 28, 0.9));
+}
